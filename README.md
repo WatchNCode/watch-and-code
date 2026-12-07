@@ -13,6 +13,7 @@
 | 04 | تطبيق مصروفات | select · localStorage · reduce · filter · for...of · for...in · رسم بياني | [04-expenses-app](04-expenses-app) |
 | 06 | HTML من الصفر: صفحة شخصية | الهيكل الأساسي · head و body · عناوين وفقرات · img · قوايم · لينكات · form | [06-html-basics](06-html-basics) |
 | 07 | CSS من الصفر: نفس الصفحة الشخصية | القاعدة · الألوان · box model · Flexbox · Grid · class · media query | [07-css-basics](07-css-basics) |
+| 08 | JavaScript من الصفر: الفورم يشتغل بجد | console.log · const و let · array · loop · DOM · function · addEventListener · if | [08-js-basics](08-js-basics) |
 
 ## تشغّل أي مشروع إزاي
 1. نزّل الكود: زرار **Code** ⬅ **Download ZIP**.
